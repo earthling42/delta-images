@@ -1,0 +1,10 @@
+[package]
+name = "delta-images"
+version = "0.1.0"
+edition = "2024"
+description = "Compare images across multiple dimensions"
+license = "MIT"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11.5", features = ["v4_24"] }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp", "tiff", "ico", "qoi", "tga", "pnm"] }
